@@ -1,5 +1,8 @@
 # Getting Started with Termux
 
+![Termux Bash Basics](../assets/images/tutorials/bash.svg){width=100%}
+
+
 ## Installation
 
 Termux is a terminal emulator and Linux environment for Android. Install it from the recommended source:

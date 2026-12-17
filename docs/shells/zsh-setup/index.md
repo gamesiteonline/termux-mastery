@@ -1,5 +1,8 @@
 # Zsh Setup
 
+![Zsh Illustration](../assets/images/tutorials/zsh.svg){width=100%}
+
+
 ![Shell Comparison](../../../assets/images/screenshots/shell-comparison.svg)
 *Zsh with syntax highlighting*
 
