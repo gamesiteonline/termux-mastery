@@ -1,5 +1,13 @@
 # Termux Mastery: Transform Android into a Dev Powerhouse
 
+<div align="center">
+  <img src="assets/images/branding/hero.svg" alt="Termux Mastery hero banner" width="600"/>
+</div>
+
+**Creator:** Fahad Mohamed | Tanzania | GameSiteOnline  
+**Tagline:** Transform Android into a Dev Powerhouse.
+
+
 ![Termux Mastery Banner](client/public/banner.png)
 
 ## About the Project

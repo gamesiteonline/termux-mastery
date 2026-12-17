@@ -105,6 +105,10 @@ export default function Home() {
 
   return (
     <div className="flex flex-col min-h-screen">
+      <section className="relative hero-bg">
+        <img src="/assets/images/branding/hero.svg" alt="Termux Mastery hero banner" className="w-full h-auto max-w-2xl mx-auto"/>
+      </section>
+
       <header className="doc-header">
         <div className="flex h-16 items-center justify-between px-6">
           <div className="flex items-center gap-4">
