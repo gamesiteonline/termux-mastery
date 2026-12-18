@@ -133,6 +133,14 @@ nav:
       - Bootstrap Script: advanced/bootstrap-script/index.md
       - Building Packages: advanced/termux-packages/index.md
       - Proot Distro: advanced/proot-distro/index.md
+  - Python Development:
+      - Getting Started: python-development/index.md
+  - Git & GitHub:
+      - Basics: git-github/index.md
+  - Databases:
+      - SQLite: databases/index.md
+  - Networking:
+      - OpenSSH: networking/index.md
   - Examples:
       - 100 Cool Examples: examples/cool-examples/index.md
       - Showcase: examples/showcase/index.md
